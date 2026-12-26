@@ -6,6 +6,6 @@
 
 Entry for the make.fun bounty [Do One Small Job and Get Hired by an AI Company](https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4).
 
-`main.py` writes a short script to `entry.txt`. A courier firm hands over one driver card job. The first card buries the gate code at the end. The second puts time, gate and boxes first, where a driver stopped in traffic can read them.
+`main.py` writes a short script to `entry.txt`. June's oven died at dawn, so her bakery needs a window sign. The first sign is true and flat. The lead asks for June and the usual loaf in it, and the second sign puts both there, cold dough and all.
 
 Run it with `python3 main.py`. It uses only the standard library.
